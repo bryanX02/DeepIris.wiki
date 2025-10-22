@@ -57,6 +57,8 @@ El proyecto se dividirá en dos grandes áreas tecnológicas: el entrenamiento d
 * Base de datos local y externa: SQLite, para persistir las configuraciones del usuario o los resultados de los análisis. Y Firebase para el mantenimiento de usuarios.
 * APIs externas: Se explorará el uso de Retrofit para la comunicación con APIs de mensajería (Telegram) si la integración resulta viable.
 
+**[Arquitectura simple provisional](https://github.com/bryanX02/DeepIris/wiki/Arquitectura_simple)**
+
 ## 4. Metodología de desarrollo: Scrum
 
 Este TFG se gestionará utilizando la metodología ágil **Scrum** para fomentar un desarrollo iterativo, adaptable y centrado en la entrega de valor continua.
