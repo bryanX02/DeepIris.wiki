@@ -91,9 +91,9 @@ A continuación, se encuentran los enlaces a la documentación de cada Sprint.
 * **Fechas:** 13/10/2025 - 26/10/2025
 * **Objetivo:** Establecer el entorno de desarrollo, la estructura técnica del proyecto y el backlog inicial.
 * **Documentos:**
-    * [Sprint 0 - Planning](Sprint_0_Planning.md)
-    * `[Sprint 0 - Review]` (Pendiente de crear)
-    * `[Sprint 0 - Retrospective]` (Pendiente de crear)
+    * [Sprint 0 - Planning](https://github.com/bryanX02/DeepIris/wiki/Sprint_0_Planning.md)
+    * [Sprint 0 - Review](https://github.com/bryanX02/DeepIris/wiki/Sprint_0_Review.md)
+    * [Sprint 0 - Retrospective](https://github.com/bryanX02/DeepIris/wiki/Sprint_0_Retrospective.md)
 
 
 
