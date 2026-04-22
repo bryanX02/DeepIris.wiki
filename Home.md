@@ -34,7 +34,7 @@ El objetivo de este proyecto es el desarrollo de una aplicación móvil Android 
 
 La solución se centrará en aplicar técnicas avanzadas de:
 * Procesamiento de Lenguaje Natural (NLP) para texto.
-* Visión por Computador para imágenes y vídeos.
+* Visión por Computador para imágenes y audio.
 
 Adicionalmente, se investigará la viabilidad de integrar la herramienta con aplicaciones de mensajería como Telegram o Signal.
 
